@@ -21,7 +21,7 @@ Passionate about building reliable, scalable, and user-friendly software solutio
 | Project | Description |
 | --- | --- |
 | [PlantMind AI](https://github.com/ahmdbdarnh/PlantMindAi) | AI-powered autonomous greenhouse monitoring and control system. |
-| [Data Lakehouse](https://github.com/ahmdbdarnh/Data-Engineering--Project-Final) | Data engineering platform supporting batch and stream processing. |
+| [Data Lakehouse](https://github.com/ahmdbdarnh/Amazon-eCommerce-Lakehouse) | Data engineering platform supporting batch and stream processing. |
 | [Takalot](https://github.com/ahmdbdarnh/Takalot) | Full-stack maintenance platform with AI-powered image classification. |
 
 ## Currently Learning
